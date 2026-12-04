@@ -9,7 +9,7 @@ st.set_page_config(
     layout="wide"
 )
 
-MODEL = "gemini-2.5-flash"
+MODEL = "gemini-3.5-flash"
 
 # Secure Gemini connection
 try:
